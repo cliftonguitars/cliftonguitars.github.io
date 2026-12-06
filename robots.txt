@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cliftonguitars.github.io/sitemap.xml

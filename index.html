@@ -8,10 +8,20 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Clifton Guitars | Guitars, Basses, Ukuleles, Pianos &amp; E-Drums">
 <meta property="og:description" content="Quality instruments at prices that make sense. Shop online or visit our store at 903 Aurora Blvd. cor. Harvard St., Cubao, Quezon City.">
-<meta property="og:image" content="phoenix.webp">
+<meta property="og:url" content="https://cliftonguitars.github.io/">
+<meta property="og:site_name" content="Clifton Guitars">
+<meta property="og:locale" content="en_PH">
+<meta property="og:image" content="https://cliftonguitars.github.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Clifton Guitars – Phoenix Stratocaster lineup">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Clifton Guitars | Guitars, Basses, Ukuleles, Pianos &amp; E-Drums">
+<meta name="twitter:image" content="https://cliftonguitars.github.io/og-image.jpg">
+<link rel="canonical" href="https://cliftonguitars.github.io/">
 <meta name="theme-color" content="#0d0c0a">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MusicStore","name":"Clifton Guitars",
+{"@context":"https://schema.org","@type":"MusicStore","name":"Clifton Guitars","url":"https://cliftonguitars.github.io/","telephone":"+63 917 639 0843","email":"cliftonguitars123@gmail.com","image":"https://cliftonguitars.github.io/og-image.jpg",
 "description":"Online music store in the Philippines with a physical store in Cubao, Quezon City.",
 "address":{"@type":"PostalAddress","streetAddress":"2F, 903 Aurora Blvd. corner Harvard St., Cubao","addressLocality":"Quezon City","addressRegion":"Metro Manila","addressCountry":"PH"},
 "openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"11:00","closes":"20:00"},
@@ -150,7 +160,7 @@ section{padding:90px 0}
 .quote figcaption b{font-size:1rem}
 .quote figcaption span{color:var(--muted);font-size:.85rem}
 .vh{font-size:1.5rem;margin-bottom:18px;text-align:center}
-.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.vids{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .vid{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:border-color .2s,transform .2s}
 .vid:hover{border-color:var(--gold2);transform:translateY(-3px)}
 .vid .pl{width:40px;height:40px;border-radius:50%;background:#e62117;display:grid;place-items:center;font-size:.9rem;margin-bottom:6px}
@@ -218,7 +228,7 @@ section{padding:90px 0}
 .store b{font-size:.98rem}
 .store small{color:var(--muted);font-size:.78rem}
 [hidden]{display:none!important}
-.price{align-self:flex-start;display:inline-flex;align-items:baseline;gap:8px;margin:-2px 0 12px;background:#231f19;border:1px solid var(--line);border-radius:10px;padding:6px 12px}
+.price{align-self:flex-start;display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:-2px 0 12px;background:#231f19;border:1px solid var(--line);border-radius:10px;padding:6px 12px}
 .price span{font-size:.72rem;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
 .price b{color:var(--gold);font-size:1rem}
 .price.has b{font-size:1.3rem;font-family:"Playfair Display",serif}
@@ -396,6 +406,21 @@ footer a:hover{color:var(--gold)}
 .eg-buy{justify-content:center;margin-top:30px}
 .eg-loc{text-align:center;color:var(--muted);margin-top:16px}
 @media(max-width:760px){.eg-grid{grid-template-columns:1fr}.engrave{padding:64px 0}}
+
+.acc .price,.model .price{flex:0 0 auto!important;align-self:flex-start;margin:4px 0 10px}
+.acc .price.has b{font-size:1.1rem}
+/* compact product cards on phones */
+.details{display:contents}
+.more-btn{display:none}
+@media(max-width:760px){
+  .info .tag,.info h3,.info .price,.info .variant,.info .colors{order:0}
+  .info .buy{order:4;align-self:stretch;max-width:none}
+  .more-btn{order:5;display:flex;align-items:center;justify-content:center;gap:6px;margin-top:12px;background:none;border:1px solid var(--line);color:var(--gold);border-radius:999px;padding:12px;font:600 .92rem Inter,sans-serif;cursor:pointer}
+  .more-btn span{transition:transform .2s}
+  .details{display:none;order:6;margin-top:14px}
+  .product.open .details{display:block}
+  .product.open .more-btn span{transform:rotate(180deg)}
+}
 </style>
 </head>
 <body>
@@ -472,7 +497,7 @@ footer a:hover{color:var(--gold)}
     </div>
 
     <div class="cats">
-      <a class="cat" href="#semi-hollow"><img src="es_yellow.webp" alt="" loading="lazy"><span>Semi Hollow ES335</span></a>
+      <a class="cat" href="#phoenix"><img src="phoenix.webp" alt="" loading="lazy"><span>Phoenix Stratocaster</span></a>
       <a class="cat" href="#pioneer"><img src="st_pack.webp" alt="" loading="lazy"><span>Pioneer Stratocaster</span></a>
       <a class="cat" href="#telecaster"><img src="tl_sunburst.webp" alt="" loading="lazy"><span>Vintage Custom Tele</span></a>
       <a class="cat" href="#staccato"><img src="aj_walnut.webp" alt="" loading="lazy"><span>Staccato AJ335</span></a>
@@ -496,28 +521,6 @@ footer a:hover{color:var(--gold)}
     </div>
 
 
-<article class="product" id="semi-hollow" data-cat="electric" data-name="clifton semi hollow es335 type electric guitar semi-hollow electric vintage yellow wine red blue black semi-hollow body with f-holes dual humbucker pickups tune-o-matic style bridge and stop tailpiece 2 volume, 2 tone knobs, 3-way switch ">
-  <div class="gallery">
-    <div class="main"><img src="es_yellow.webp" alt="Clifton Semi Hollow ES335 Type Electric Guitar – Vintage Yellow" loading="lazy"></div>
-    <div class="thumbs"><button class="thumb on" data-dark="0" data-img="es_yellow" data-label="Vintage Yellow" aria-label="Show Vintage Yellow"><img src="es_yellow.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#e6a21a"></span>Vintage Yellow</span></button><button class="thumb" data-dark="0" data-img="es_red" data-label="Wine Red" aria-label="Show Wine Red"><img src="es_red.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#8e1520"></span>Wine Red</span></button><button class="thumb" data-dark="0" data-img="es_blue" data-label="Blue" aria-label="Show Blue"><img src="es_blue.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#1f3f9a"></span>Blue</span></button><button class="thumb" data-dark="0" data-img="es_black" data-label="Black" aria-label="Show Black"><img src="es_black.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#111"></span>Black</span></button></div>
-  </div>
-  <div class="info">
-    <span class="tag">Semi-Hollow</span>
-    <h3>Clifton Semi Hollow ES335 Type Electric Guitar</h3>
-    <p class="price" data-price="semi-hollow"><span>Price</span> <b>Message us for the latest price</b></p>
-    <p class="variant">Showing: <strong>Vintage Yellow</strong></p>
-    <p>A classic semi-hollow body with two humbuckers: warm and round for jazz and blues, with plenty of bite for rock.</p>
-    <ul class="feats"><li>Semi-hollow body with F-holes</li><li>Dual humbucker pickups</li><li>Tune-o-matic style bridge and stop tailpiece</li><li>2 volume, 2 tone knobs, 3-way switch</li></ul>
-    <p class="box">🎁 Gig bag, cable, strap and Allen wrench included</p>
-    <div class="buy">
-      <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
-      <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
-      <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
-      <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Semi%20Hollow%20ES335%20Type%20Electric%20Guitar.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div>
-  </div>
-</article>
-
 <article class="product" id="pioneer" data-cat="electric" data-name="clifton pioneer stratocaster best electric for beginners electric starter package 5-way switch guide poplar body, north eastern maple c-shaped neck synthetic rosewood fretboard, 21 stainless steel frets 648 mm scale, 42 mm nut width 3 clifton single coils (metallic red: hss) 5-way switch, 1 volume, 1 tone synchronized tremolo, closed-gear tuners black white sunburst surf green shell pink khaki metallic red (hss)">
   <div class="gallery">
     <div class="main"><img src="st_pack.webp" alt="Clifton Pioneer Stratocaster – Starter Package" loading="lazy"></div>
@@ -528,15 +531,18 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Pioneer Stratocaster</h3>
     <p class="price" data-price="pioneer"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Starter Package</strong></p><div class="colors"><span class="cl">Available colors:</span><span class="chip-c"><i style="background:#111"></i>Black</span><span class="chip-c"><i style="background:#f2f2f2"></i>White</span><span class="chip-c"><i style="background:#8a3b12"></i>Sunburst</span><span class="chip-c"><i style="background:#a8e0c4"></i>Surf Green</span><span class="chip-c"><i style="background:#f2c6c2"></i>Shell Pink</span><span class="chip-c"><i style="background:#c3b091"></i>Khaki</span><span class="chip-c"><i style="background:#b3121e"></i>Metallic Red (HSS)</span></div>
+    <div class="details" id="d-pioneer">
     <p>The all-rounder, now with stainless steel frets. Five pickup positions take you from crisp funk to smooth blues. The new Metallic Red version comes with an HSS pickup setup.</p>
     <ul class="feats"><li>Poplar body, North Eastern maple C-shaped neck</li><li>Synthetic rosewood fretboard, 21 stainless steel frets</li><li>648 mm scale, 42 mm nut width</li><li>3 Clifton single coils (Metallic Red: HSS)</li><li>5-way switch, 1 volume, 1 tone</li><li>Synchronized tremolo, closed-gear tuners</li></ul>
-    <p class="box">🎁 Package includes Clifton padded bag, strap, tremolo bar, cable and Allen key. Choose the variation with a 15-watt amp with overdrive for a complete starter set</p>
+    <p class="box">🎁 Package includes Clifton padded bag, strap, tremolo bar, cable and Allen key. Choose the variation with a 15-watt amp with overdrive for a complete starter set</p><a class="demo" href="https://www.youtube.com/watch?v=pCiKKtqOa8g" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-pioneer">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/Clifton-Pioneer-Stratocaster-Electric-Guitar-Package-i.20916308.1377026803" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Pioneer%20Stratocaster.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=pCiKKtqOa8g" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
@@ -550,14 +556,67 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Phoenix Stratocaster</h3>
     <p class="price" data-price="phoenix"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>All 6 Colors</strong></p><div class="colors"><span class="cl">Available colors:</span><span class="chip-c"><i style="background:#b5321c"></i>Cherry Burst</span><span class="chip-c"><i style="background:#55612b"></i>Army Green</span><span class="chip-c"><i style="background:#f2b8c0"></i>Pink</span><span class="chip-c"><i style="background:#0f5a52"></i>Metallic Green</span><span class="chip-c"><i style="background:#e8dfc4"></i>Khaki</span><span class="chip-c"><i style="background:#111"></i>Black</span></div>
+    <div class="details" id="d-phoenix">
     <p>The step-up Strat. An HSS pickup setup with coil split gives you fat humbucker crunch and classic single-coil sparkle in one guitar, with smooth playability and a stable 6-point tremolo.</p>
     <ul class="feats"><li>HSS pickups with coil split</li><li>6-point tremolo, stable and reliable</li><li>Smooth, comfortable neck for easy playing</li><li>Quality build, timeless tone</li></ul>
     <p class="box">🎁 Available now in 6 colors. Message us to check stock of your color</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-phoenix">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Phoenix%20Stratocaster.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
+    </div>
+  </div>
+</article>
+
+<article class="product" id="hss-setup" data-cat="electric" data-name="clifton stratocaster hss setup 4.8★ on lazada electric black hss pickup configuration classic stratocaster body now with stainless steel frets option with amp available sunburst black white">
+  <div class="gallery">
+    <div class="main"><img src="hss.webp" alt="Clifton Stratocaster HSS Setup – Black" loading="lazy"></div>
+    <div class="thumbs"><button class="thumb on" data-dark="0" data-img="hss" data-label="Black" aria-label="Show Black"><img src="hss.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#111"></span>Black</span></button></div>
+  </div>
+  <div class="info">
+    <span class="tag">4.8★ on Lazada</span>
+    <h3>Clifton Stratocaster HSS Setup</h3>
+    <p class="price" data-price="hss-setup"><span>Price</span> <b>Message us for the latest price</b></p>
+    <p class="variant">Showing: <strong>Black</strong></p><div class="colors"><span class="cl">Available colors:</span><span class="chip-c"><i style="background:#8a3b12"></i>Sunburst</span><span class="chip-c"><i style="background:#111"></i>Black</span><span class="chip-c"><i style="background:#f2f2f2"></i>White</span></div>
+    <div class="details" id="d-hss-setup">
+    <p>A classic Stratocaster body with an HSS pickup setup: a humbucker for heavier tones plus single coils for clean sparkle. Now with stainless steel frets.</p>
+    <ul class="feats"><li>HSS pickup configuration</li><li>Classic Stratocaster body</li><li>Now with stainless steel frets</li><li>Option with amp available</li></ul>
+    <p class="box">🎁 Package includes Clifton gig bag, cable, Clifton strap and Allen wrench</p><a class="demo" href="https://www.youtube.com/watch?v=nQDG8HjRNT0" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-hss-setup">See details <span>▾</span></button>
+    <div class="buy">
+      <a class="btn gold" href="https://shopee.ph/Clifton-Stratocaster-HSS-setup-i.20916308.11919527147" target="_blank" rel="noopener">Buy on Shopee</a>
+      <a class="btn line" href="https://www.lazada.com.ph/products/clifton-stratocaster-hss-setup-i2175839736.html" target="_blank" rel="noopener">Buy on Lazada</a>
+      <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
+      <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Stratocaster%20HSS%20Setup.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
+    </div>
+  </div>
+</article>
+
+<article class="product" id="headless" data-cat="electric" data-name="clifton headless guitar bestseller electric blue compact headless design two humbucker pickups maple fretboard easy to carry and travel with ">
+  <div class="gallery">
+    <div class="main"><img src="headless.webp" alt="Clifton Headless Guitar – Blue" loading="lazy"></div>
+    <div class="thumbs"><button class="thumb on" data-dark="0" data-img="headless" data-label="Blue" aria-label="Show Blue"><img src="headless.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#2a7fc0"></span>Blue</span></button></div>
+  </div>
+  <div class="info">
+    <span class="tag">Bestseller</span>
+    <h3>Clifton Headless Guitar</h3>
+    <p class="price" data-price="headless"><span>Price</span> <b>Message us for the latest price</b></p>
+    <p class="variant">Showing: <strong>Blue</strong></p>
+    <div class="details" id="d-headless">
+    <p>A compact headless guitar that's easy to carry and travel with. Restocks sell out fast, so message us to check stock.</p>
+    <ul class="feats"><li>Compact headless design</li><li>Two humbucker pickups</li><li>Maple fretboard</li><li>Easy to carry and travel with</li></ul>
+    <p class="box">🎁 Package includes Clifton gig bag, cable, Clifton strap and Allen wrench</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-headless">See details <span>▾</span></button>
+    <div class="buy">
+      <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
+      <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
+      <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
+      <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Headless%20Guitar.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
     </div>
   </div>
 </article>
@@ -572,15 +631,18 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Vintage Custom Telecaster</h3>
     <p class="price" data-price="telecaster"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>3-Tone Sunburst</strong></p>
+    <div class="details" id="d-telecaster">
     <p>Simple, punchy and twangy. The Tele is the go-to for country, indie and rock rhythm players. Now with stainless steel frets and a new headstock.</p>
     <ul class="feats"><li>Poplar body, North Eastern maple neck</li><li>Maple fretboard with stainless steel frets</li><li>2 single-coil pickups</li><li>Top-load / string-thru bridge with 6 brass barrel saddles</li><li>3-way switch, volume and tone</li></ul>
-    <p class="box">🎁 Comes with a quality Clifton padded bag, strap and cable</p>
+    <p class="box">🎁 Comes with a quality Clifton padded bag, strap and cable</p><a class="demo" href="https://www.youtube.com/watch?v=I5AYztuGxEA" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-telecaster">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Vintage%20Custom%20Telecaster.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=I5AYztuGxEA" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
@@ -594,9 +656,12 @@ footer a:hover{color:var(--gold)}
     <h3>Staccato AJ335 Semi-Hollow ES335</h3>
     <p class="price" data-price="staccato"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Green w/ Stripes</strong></p>
+    <div class="details" id="d-staccato">
     <p>A head-turner. Bound semi-hollow body, dual humbuckers and a Bigsby-style vibrato for that vintage shimmer.</p>
     <ul class="feats"><li>Semi-hollow body with binding</li><li>Dual humbucker pickups</li><li>Bigsby-style vibrato tailpiece</li><li>Rounded stainless steel frets</li><li>Locking tuners</li><li>Block fretboard inlays</li></ul>
     <p class="box">🎁 Comes with a heavy padded gig bag. Try it in person at our Cubao store</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-staccato">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/product/20916308/40679644619" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -616,9 +681,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Vintage Custom Jazz Bass</h3>
     <p class="price" data-price="jazz-bass"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Black</strong></p><div class="colors"><span class="cl">Strings:</span><span class="chip-c"><i style="background:#c9a54f"></i>4-String</span><span class="chip-c"><i style="background:#c9a54f"></i>5-String</span></div>
+    <div class="details" id="d-jazz-bass">
     <p>The do-it-all bass. Two Jazz pickups give you a punchy, growly tone for funk, rock, worship and jazz. Available in 4-string and 5-string versions.</p>
     <ul class="feats"><li>Jazz single-coil pickups</li><li>Comfortable C-shaped neck, rosewood fretboard</li><li>Synthetic bone nut, 4-saddle standard bridge</li><li>Master volume and tone controls</li><li>Standard open-gear tuners</li></ul>
     <p class="box">🎁 Padded gig bag, cable, strap and Allen wrench included</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-jazz-bass">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -638,9 +706,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Vintage Custom Precision Bass</h3>
     <p class="price" data-price="precision-bass"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>3-Tone Sunburst</strong></p><div class="colors"><span class="cl">Strings & colors:</span><span class="chip-c"><i style="background:#c9a54f"></i>4-String</span><span class="chip-c"><i style="background:#c9a54f"></i>5-String</span><span class="chip-c"><i style="background:#8a3b12"></i>Sunburst</span><span class="chip-c"><i style="background:#111"></i>Black</span><span class="chip-c"><i style="background:#e8c33a"></i>Yellow</span><span class="chip-c"><i style="background:#f2b8c6"></i>Pink</span><span class="chip-c"><i style="background:#2a4fa0"></i>Metallic Blue</span></div>
+    <div class="details" id="d-precision-bass">
     <p>The classic P-bass thump that sits right in the mix. Simple, fat and dependable, and available in 4-string and 5-string versions.</p>
     <ul class="feats"><li>Clifton X-1 Series split single-coil pickup</li><li>Classic P-bass body with cream pickguard</li><li>Rosewood fretboard</li><li>Volume and tone controls</li></ul>
     <p class="box">🎁 Padded gig bag, cable, strap and Allen wrench included</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-precision-bass">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/Clifton-4-String-Precision-Pbass-Bass-Guitar-i.20916308.2218807774" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -660,9 +731,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton 32&quot; Mini Bass</h3>
     <p class="price" data-price="mini-bass"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Mini Jazz – Natural</strong></p><div class="colors"><span class="cl">Versions:</span><span class="chip-c"><i style="background:#d8b98a"></i>Mini Jazz Bass</span><span class="chip-c"><i style="background:#a8e6c4"></i>Mini Precision Bass</span></div>
+    <div class="details" id="d-mini-bass">
     <p>Compact but serious bass. At just 32 inches long with a super-short scale, it's easy to carry, comfortable for smaller players, and perfect for practice, travel and recording.</p>
     <ul class="feats"><li>32&quot; total length, about 22⅞&quot; scale</li><li>Paulownia body, maple neck, satin finish</li><li>Jazz pickups or Clifton X-1 split single-coil (Precision)</li><li>Closed-gear tuners</li></ul>
     <p class="box">🎁 Mini Jazz shown with gig bag, cable, strap and Allen wrench. Ask us about available colors</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-mini-bass">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -682,9 +756,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Stingray 5-String Bass</h3>
     <p class="price" data-price="stingray-bass"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Surf Green</strong></p><div class="colors"><span class="cl">Available colors:</span><span class="chip-c"><i style="background:#a8e6c4"></i>Surf Green</span><span class="chip-c"><i style="background:#d8b98a"></i>Natural</span><span class="chip-c"><i style="background:#5a3418"></i>Tobaccoburst</span><span class="chip-c"><i style="background:#f2c6c2"></i>Shell Pink</span><span class="chip-c"><i style="background:#f2f2f2"></i>White</span></div>
+    <div class="details" id="d-stingray-bass">
     <p>Modern punch with that iconic Stingray look. An active humbucker gives you a tight, powerful low end that cuts through any band mix.</p>
     <ul class="feats"><li>5 strings with active electronics</li><li>Stingray-style humbucker pickup</li><li>21 frets, solid body</li><li>Chrome control plate with EQ</li></ul>
     <p class="box">🎁 Gig bag, cable, strap and Allen wrench included</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-stingray-bass">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -704,15 +781,18 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton A Series (A1 &amp; A2) Solid Top</h3>
     <p class="price" data-price="a-series"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>A1 – Natural</strong></p><div class="colors"><span class="cl">Body sizes:</span><span class="chip-c"><i style="background:#d8b98a"></i>GS Mini 36&quot;</span><span class="chip-c"><i style="background:#d8b98a"></i>Dreadnought Mini</span><span class="chip-c"><i style="background:#d8b98a"></i>Dreadnought 41&quot;</span><span class="chip-c"><i style="background:#d8b98a"></i>Orchestra Model (OM)</span><span class="chip-c"><i style="background:#d8b98a"></i>Grand Orchestra</span><span class="chip-c"><i style="background:#d8b98a"></i>Super Jumbo</span></div>
+    <div class="details" id="d-a-series">
     <p>Clifton's famous solid-top acoustic: "No Frills, Just Tone." A solid Sitka spruce top and quality hardware at a price that makes sense.</p>
     <ul class="feats"><li>Solid Sitka spruce top</li><li>Laminated sapele back and sides</li><li>Rosewood fingerboard and bridge, bone nut and saddle</li><li>304 stainless steel frets, 4.0 mm dot inlays</li><li>Die-cast black tuners, Alice phosphor bronze strings</li><li>Clifton KLT18B piezo pickup with built-in gooseneck mic (EQ versions)</li><li>Available with or without EQ</li></ul>
-    <p class="box">🎁 Message us to check which sizes and finishes are in stock</p>
+    <p class="box">🎁 Message us to check which sizes and finishes are in stock</p><a class="demo" href="https://www.youtube.com/watch?v=2x_VyG0vIrQ" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-a-series">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20A%20Series%20%28A1%20%26%20A2%29%20Solid%20Top.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=2x_VyG0vIrQ" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
@@ -726,15 +806,18 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton S Series</h3>
     <p class="price" data-price="s-series"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>S Series – Spruce</strong></p><div class="colors"><span class="cl">Models:</span><span class="chip-c"><i style="background:#e9d6a8"></i>S1 Spruce</span><span class="chip-c"><i style="background:#7b4026"></i>S3 Mahogany</span></div>
+    <div class="details" id="d-s-series">
     <p>Built from the A Series, with upgrades to both tone and looks. Choose the S1 with a spruce top or the S3 in mahogany.</p>
     <ul class="feats"><li>Solid wood construction</li><li>S1: Spruce · S3: Mahogany</li><li>GS Mini or Grand Orchestra body</li><li>Acoustic-electric versions: S1-GOE, S3-GOE, S1-GME, S3-GME</li></ul>
-    <p class="box">🎁 Our step-up from the A Series</p>
+    <p class="box">🎁 Our step-up from the A Series</p><a class="demo" href="https://www.youtube.com/watch?v=B9SdWzgeXqk" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-s-series">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20S%20Series.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=B9SdWzgeXqk" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
@@ -748,9 +831,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton K Series</h3>
     <p class="price" data-price="k-series"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Mahogany Mini &amp; Dreadnought</strong></p><div class="colors"><span class="cl">Options:</span><span class="chip-c"><i style="background:#e9d6a8"></i>Spruce Mini</span><span class="chip-c"><i style="background:#e9d6a8"></i>Spruce Dreadnought</span><span class="chip-c"><i style="background:#7b4026"></i>Mahogany Mini</span><span class="chip-c"><i style="background:#7b4026"></i>Mahogany Dreadnought</span></div>
+    <div class="details" id="d-k-series">
     <p>Our most budget-friendly acoustic-electric, still with pro touches like stainless steel frets and a bone nut and saddle.</p>
     <ul class="feats"><li>36&quot; Mini or 41&quot; Dreadnought</li><li>Spruce or Mahogany, laminated top and sides</li><li>Clifton Wizard Neck, stainless steel frets</li><li>Bone nut and saddle, full body and neck binding</li><li>Pickup with built-in tuner</li><li>Bass, Mid, Treble and Presence controls</li></ul>
     <p class="box">🎁 Plug-and-play ready for gigs, worship and busking</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-k-series">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -770,36 +856,42 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton Raven RY-41</h3>
     <p class="price" data-price="raven"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Natural</strong></p><div class="colors"><span class="cl">Available colors:</span><span class="chip-c"><i style="background:#e9d6a8"></i>Natural</span><span class="chip-c"><i style="background:#111"></i>Black</span></div>
+    <div class="details" id="d-raven">
     <p>An easy first guitar. A full-size cutaway acoustic at an entry-level price, made for learning your first chords.</p>
     <ul class="feats"><li>RY-41 cutaway body</li><li>Linden top, back and sides</li><li>Dual-action truss rod</li><li>Raven KLT-17A pickup</li></ul>
-    <p class="box">🎁 Gig bag included</p>
+    <p class="box">🎁 Gig bag included</p><a class="demo" href="https://www.youtube.com/watch?v=R2J8fG2Uscc" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-raven">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Raven%20RY-41.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=R2J8fG2Uscc" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
-<article class="product" id="acoustic-package" data-cat="acoustic" data-name="clifton acoustic guitar starter package beginner package acoustic black package cutaway acoustic body black finish softcase and clifton strap included capo, pick holder with picks, phone holder and pickguard included ">
+<article class="product" id="bitstring" data-cat="acoustic" data-name="bitstring acoustic guitar package beginner package acoustic black package cutaway acoustic body black finish available with or without pickups softcase and clifton strap included capo, pick holder with picks, phone holder and pickguard included ">
   <div class="gallery">
-    <div class="main"><img src="ac_pack.webp" alt="Clifton Acoustic Guitar Starter Package – Black Package" loading="lazy"></div>
+    <div class="main"><img src="ac_pack.webp" alt="Bitstring Acoustic Guitar Package – Black Package" loading="lazy"></div>
     <div class="thumbs"><button class="thumb on" data-dark="0" data-img="ac_pack" data-label="Black Package" aria-label="Show Black Package"><img src="ac_pack.webp" alt="" loading="lazy"><span class="tl"><span class="sw" style="background:#111"></span>Black Package</span></button></div>
   </div>
   <div class="info">
     <span class="tag">Beginner Package</span>
-    <h3>Clifton Acoustic Guitar Starter Package</h3>
-    <p class="price" data-price="acoustic-package"><span>Price</span> <b>Message us for the latest price</b></p>
+    <h3>Bitstring Acoustic Guitar Package</h3>
+    <p class="price" data-price="bitstring"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Black Package</strong></p>
+    <div class="details" id="d-bitstring">
     <p>A black cutaway acoustic guitar bundled with the essentials a beginner needs, so you can start playing the day it arrives.</p>
-    <ul class="feats"><li>Cutaway acoustic body</li><li>Black finish</li><li>Softcase and Clifton strap included</li><li>Capo, pick holder with picks, phone holder and pickguard included</li></ul>
+    <ul class="feats"><li>Cutaway acoustic body</li><li>Black finish</li><li>Available with or without pickups</li><li>Softcase and Clifton strap included</li><li>Capo, pick holder with picks, phone holder and pickguard included</li></ul>
     <p class="box">🎁 Package includes softcase, capo, Clifton strap, guitar pick holder with picks, phone holder and pickguard</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-bitstring">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
-      <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Acoustic%20Guitar%20Starter%20Package.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
+      <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Bitstring%20Acoustic%20Guitar%20Package.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
     </div>
   </div>
 </article>
@@ -814,9 +906,12 @@ footer a:hover{color:var(--gold)}
     <h3>Harmony HM-41 Acoustic-Electric</h3>
     <p class="price" data-price="harmony"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Black</strong></p>
+    <div class="details" id="d-harmony">
     <p>A sleek black cutaway that's ready for the stage. The Clifton SV-6S preamp lets you shape your plugged-in tone in seconds.</p>
     <ul class="feats"><li>HM-41 dreadnought cutaway, black finish</li><li>Clifton SV-6S preamp with LCD tuner</li><li>Bass, Mid, Treble and Presence EQ</li><li>Volume and phase controls</li></ul>
     <p class="box">🎁 Harmony gig bag included</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-harmony">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -836,9 +931,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton CUK-520 Mahogany Ukulele</h3>
     <p class="price" data-price="cuk-520"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>CUK-520 with Accessories</strong></p><div class="colors"><span class="cl">Options:</span><span class="chip-c"><i style="background:#8a4a2a"></i>Concert</span><span class="chip-c"><i style="background:#8a4a2a"></i>Soprano w/ pickup</span><span class="chip-c"><i style="background:#8a4a2a"></i>Tenor w/ pickup</span></div>
+    <div class="details" id="d-cuk-520">
     <p>Clifton's signature mahogany ukulele: warm, sweet and comfortable to play, with an engraved design and matte finish. It comes with everything you need to start strumming.</p>
     <ul class="feats"><li>Mahogany top, back and sides</li><li>Matte finish with engraved design</li><li>Concert size (23&quot;), also in soprano and tenor</li><li>Versions with built-in pickup available</li></ul>
     <p class="box">🎁 FREE padded gig bag (5 mm padding), strap, capo and clip-on tuner. Bag color may vary</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-cuk-520">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -858,9 +956,12 @@ footer a:hover{color:var(--gold)}
     <h3>Hapylele Soprano Ukulele Set</h3>
     <p class="price" data-price="hapylele"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Light Blue Set</strong></p>
+    <div class="details" id="d-hapylele">
     <p>A fun, colorful and very affordable starter uke. The perfect first instrument for kids and beginners, or a gift.</p>
     <ul class="feats"><li>Soprano size, easy for small hands</li><li>Bright, colorful finish</li><li>Complete starter set</li><li>Great for gifts and first-time players</li></ul>
     <p class="box">🎁 Comes with a Hapylele drawstring bag, spare strings, strap, pick, polishing cloth and capo</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-hapylele">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -880,9 +981,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clearance Sale Ukuleles</h3>
     <p class="price" data-price="uke-clearance"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>Assorted Ukuleles</strong></p><div class="colors"><span class="cl">Sizes:</span><span class="chip-c"><i style="background:#b5764a"></i>Soprano</span><span class="chip-c"><i style="background:#b5764a"></i>Concert</span><span class="chip-c"><i style="background:#b5764a"></i>Tenor</span></div>
+    <div class="details" id="d-uke-clearance">
     <p>A great deal on assorted ukuleles from our past stock: Clifton and other brands we've carried. Expect mahogany-type woods or better, and sometimes you'll even score koa or ebony.</p>
     <ul class="feats"><li>Same price for all sizes</li><li>Choose your size: soprano, concert or tenor</li><li>Design is assigned randomly (size only)</li><li>Clifton or other brands we&#x27;ve sold before</li></ul>
     <p class="box">🎁 Add a padded bag for an extra fee (soprano and concert only, no bag for tenor). Bag color may vary</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-uke-clearance">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -902,15 +1006,18 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton FWP-01 Digital Piano</h3>
     <p class="price" data-price="fwp-01"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>White – In Store</strong></p><div class="colors"><span class="cl">Available colors:</span><span class="chip-c"><i style="background:#f2f2f2"></i>White</span><span class="chip-c"><i style="background:#111"></i>Black</span><span class="chip-c"><i style="background:#8a5a33"></i>Wood</span></div>
+    <div class="details" id="d-fwp-01">
     <p>Real piano feel without the real piano price. A full 88-key hammer-action keyboard with progressive weighting copies the touch of an acoustic piano, all in a clean, home-friendly cabinet.</p>
     <ul class="feats"><li>88 fully weighted hammer-action keys</li><li>Double-contact keys for expressive dynamics</li><li>128 tones, 100 rhythms, 80 demo songs</li><li>LCD display and built-in recording/playback</li><li>3-pedal unit with sustain</li><li>Built-in speaker cabinet</li></ul>
-    <p class="box">🎁 Shown with its stand and 3-pedal unit. Try it at our Cubao store</p>
+    <p class="box">🎁 Shown with its stand and 3-pedal unit. Try it at our Cubao store</p><a class="demo" href="https://www.youtube.com/watch?v=nWEkbhe7XOw" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-fwp-01">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/products/i5318493186.html" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20FWP-01%20Digital%20Piano.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=nWEkbhe7XOw" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
@@ -924,15 +1031,18 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton DWP-01 Digital Piano</h3>
     <p class="price" data-price="dwp-01"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>White</strong></p>
+    <div class="details" id="d-dwp-01">
     <p>A full-size 88-key digital piano with a huge sound library for lessons, practice, worship and home recording.</p>
     <ul class="feats"><li>88-key weighted hammer keyboard</li><li>800 tones, 600 rhythms, 80 demo songs</li><li>128-note polyphony</li><li>LCD display with recording/playback</li><li>3-pedal unit with sustain</li><li>Approx. 136 × 79 × 38 cm</li></ul>
-    <p class="box">🎁 Includes sustain pedal. Shown with its stand and 3-pedal unit</p>
+    <p class="box">🎁 Includes sustain pedal. Shown with its stand and 3-pedal unit</p><a class="demo" href="https://www.youtube.com/watch?v=Kg-SW9Q4ngc" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-dwp-01">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
       <a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">Buy on TikTok</a>
       <a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20DWP-01%20Digital%20Piano.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask on Messenger</a>
-    </div><a class="demo" href="https://www.youtube.com/watch?v=Kg-SW9Q4ngc" target="_blank" rel="noopener">▶ Watch demo / review on YouTube</a>
+    </div>
   </div>
 </article>
 
@@ -946,9 +1056,12 @@ footer a:hover{color:var(--gold)}
     <h3>Clifton E-Drums</h3>
     <p class="price" data-price="e-drums"><span>Price</span> <b>Message us for the latest price</b></p>
     <p class="variant">Showing: <strong>MX-110</strong></p>
+    <div class="details" id="d-e-drums">
     <p>Practice at home with a real kit feel. Four models to choose from, from the small-form MX-210 mesh set to a full-size kit with a kick tower.</p>
     <ul class="feats"><li>4 models: MX-110, MX-210, MX-310, MX-410</li><li>MX-210: small-form mesh drum set</li><li>Drum module, pads, cymbals and pedals (as shown)</li><li>Practice with headphones</li></ul>
     <p class="box">🎁 Choose the model that fits your space and level</p>
+    </div>
+    <button class="more-btn" type="button" aria-expanded="false" aria-controls="d-e-drums">See details <span>▾</span></button>
     <div class="buy">
       <a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Buy on Shopee</a>
       <a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Buy on Lazada</a>
@@ -957,51 +1070,6 @@ footer a:hover{color:var(--gold)}
     </div>
   </div>
 </article>
-
-    <div class="more" id="more-models">
-      <div class="head" style="margin-bottom:26px">
-        <span class="eyebrow">More Clifton Models</span>
-        <h3 style="font-size:clamp(1.8rem,3vw,2.4rem)">Even more to choose from</h3>
-        <p>More electric guitars from Clifton. Tap a store to see photos, colors and current stock.</p>
-      </div>
-      <div class="models">
-      <article class="model" data-name="clifton luna v2 dual humbucker mahogany body and neck rosewood fretboard 2 humbuckers 1 volume, 1 tone, 3-way switch">
-        <div class="mi">🌙</div><span class="tag">Dual Humbucker</span>
-        <h4>Clifton Luna V2</h4>
-        <ul><li>Mahogany body and neck</li><li>Rosewood fretboard</li><li>2 humbuckers</li><li>1 volume, 1 tone, 3-way switch</li></ul><p class="mcol"><b>Colors:</b> Sunburst, Purple, Smoke Gray, Black, Blue, Green, Orange, Crimson Red</p>
-        <div class="mb"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Lazada</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Luna%20V2.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask</a></div>
-        <a class="demo" href="https://www.youtube.com/watch?v=KfmTKQBcyiY" target="_blank" rel="noopener">▶ Watch demo / review</a>
-      </article>
-      <article class="model" data-name="clifton stratocaster hss setup 4.8★ on lazada hss pickup configuration classic stratocaster body option with amp available">
-        <div class="mi">⚡</div><span class="tag">4.8★ on Lazada</span>
-        <h4>Clifton Stratocaster HSS Setup</h4>
-        <ul><li>HSS pickup configuration</li><li>Classic Stratocaster body</li><li>Option with amp available</li></ul><p class="mcol"><b>Colors:</b> Sunburst, Black, White</p>
-        <div class="mb"><a class="btn gold" href="https://shopee.ph/Clifton-Stratocaster-HSS-setup-i.20916308.11919527147" target="_blank" rel="noopener">Shopee</a><a class="btn line" href="https://www.lazada.com.ph/products/clifton-stratocaster-hss-setup-i2175839736.html" target="_blank" rel="noopener">Lazada</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Stratocaster%20HSS%20Setup.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask</a></div>
-        <a class="demo" href="https://www.youtube.com/watch?v=nQDG8HjRNT0" target="_blank" rel="noopener">▶ Watch demo / review</a>
-      </article>
-      <article class="model" data-name="clifton custom jazzmaster offset poplar body, maple neck and fretboard 22 stainless steel frets, bone nut wilkinson m series pickups wilkinson vintage tuners and 2-point bridge">
-        <div class="mi">🌊</div><span class="tag">Offset</span>
-        <h4>Clifton Custom Jazzmaster Offset</h4>
-        <ul><li>Poplar body, maple neck and fretboard</li><li>22 stainless steel frets, bone nut</li><li>Wilkinson M Series pickups</li><li>Wilkinson vintage tuners and 2-point bridge</li></ul>
-        <div class="mb"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Lazada</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Custom%20Jazzmaster%20Offset.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask</a></div>
-        
-      </article>
-      <article class="model" data-name="clifton flamecaster new poplar body with flamed maple veneer maple neck with stainless steel frets two-point tremolo ceramic pickups">
-        <div class="mi">🔥</div><span class="tag">New</span>
-        <h4>Clifton Flamecaster</h4>
-        <ul><li>Poplar body with flamed maple veneer</li><li>Maple neck with stainless steel frets</li><li>Two-point tremolo</li><li>Ceramic pickups</li></ul>
-        <div class="mb"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Lazada</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Flamecaster.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask</a></div>
-        
-      </article>
-      <article class="model" data-name="clifton headless guitar bestseller compact headless design easy to carry and travel with restocks sell out fast, so message us for stock">
-        <div class="mi">✈️</div><span class="tag">Bestseller</span>
-        <h4>Clifton Headless Guitar</h4>
-        <ul><li>Compact headless design</li><li>Easy to carry and travel with</li><li>Restocks sell out fast, so message us for stock</li></ul>
-        <div class="mb"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn line" href="https://www.lazada.com.ph/shop/clifton-guitars/" target="_blank" rel="noopener">Lazada</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars?text=Hi%20Clifton%21%20I%27m%20interested%20in%20the%20Clifton%20Headless%20Guitar.%20Is%20it%20available%3F" target="_blank" rel="noopener">Ask</a></div>
-        
-      </article>
-      </div>
-    </div>
 
     <div class="allstores">
       <span class="eyebrow">Official Stores</span>
@@ -1013,7 +1081,7 @@ footer a:hover{color:var(--gold)}
         <a class="store" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener"><span class="ic" style="background:#111;border:1px solid #444">♪</span><b>TikTok Shop</b><small>@cliftonguitars</small></a>
         <a class="store" href="https://www.facebook.com/CliftonGuitars" target="_blank" rel="noopener"><span class="ic" style="background:#1877f2">f</span><b>Facebook</b><small>Clifton Guitars page</small></a>
         <a class="store" href="https://www.cliftonguitars.com/" target="_blank" rel="noopener"><span class="ic" style="background:linear-gradient(135deg,#e8cf8a,#c9a54f);color:#1a1408">C</span><b>cliftonguitars.com</b><small>Clifton Customs &amp; parts</small></a>
-        <a class="store" href="https://www.google.com/maps/search/?api=1&query=Clifton+Guitars+903+Aurora+Blvd+corner+Harvard+Cubao+Quezon+City" target="_blank" rel="noopener"><span class="ic" style="background:#2a2216;border:1px solid var(--gold2)">📍</span><b>Physical Store</b><small>2F, 903 Aurora Blvd., Cubao</small></a>
+        <a class="store" href="https://www.google.com/maps/dir/?api=1&destination=Clifton+Guitars+903+Aurora+Blvd+corner+Harvard+St+Cubao+Quezon+City" target="_blank" rel="noopener"><span class="ic" style="background:#2a2216;border:1px solid var(--gold2)">📍</span><b>Physical Store</b><small>2F, 903 Aurora Blvd., Cubao</small></a>
       </div>
     </div>
   </div>
@@ -1030,30 +1098,35 @@ footer a:hover{color:var(--gold)}
       <article class="acc">
         <div class="ai"><img src="ac_bag.webp" alt="Clifton Padded Gig Bag" loading="lazy"></div>
         <h3>Clifton Padded Gig Bag</h3>
+        <p class="price" data-price="acc-bag"><span>Price</span> <b>Message us for the latest price</b></p>
         <p>Clifton padded gig bag with a front pocket, headstock pocket and side handle.</p>
         <div class="ab"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars" target="_blank" rel="noopener">Ask</a></div>
       </article>
       <article class="acc">
         <div class="ai"><img src="ac_cable.webp" alt="SoundWave Pro Series 10M Cable" loading="lazy"></div>
         <h3>SoundWave Pro Series 10M Cable</h3>
+        <p class="price" data-price="acc-cable"><span>Price</span> <b>Message us for the latest price</b></p>
         <p>Copper core, 24 AWG oxygen-free wire with more than 70% shielding, so it stays quiet on long stage runs.</p>
         <div class="ab"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars" target="_blank" rel="noopener">Ask</a></div>
       </article>
       <article class="acc">
         <div class="ai"><img src="ac_strings.webp" alt="Clifton Acoustic Strings" loading="lazy"></div>
         <h3>Clifton Acoustic Strings</h3>
+        <p class="price" data-price="acc-strings"><span>Price</span> <b>Message us for the latest price</b></p>
         <p>Phosphor bronze, bright and rich. Gauges: 10-47 Extra Light, 11-52 Light, 12-53 Medium, 13-56 Medium.</p>
         <div class="ab"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars" target="_blank" rel="noopener">Ask</a></div>
       </article>
       <article class="acc">
         <div class="ai"><img src="ac_nosi.webp" alt="Nosi Ba Lasi Acoustic Strings" loading="lazy"></div>
         <h3>Nosi Ba Lasi Acoustic Strings</h3>
+        <p class="price" data-price="acc-nosi"><span>Price</span> <b>Message us for the latest price</b></p>
         <p>Light gauge 010-047 acoustic guitar strings.</p>
         <div class="ab"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars" target="_blank" rel="noopener">Ask</a></div>
       </article>
       <article class="acc">
         <div class="ai"><img src="ac_capo.webp" alt="Quick-Change Guitar Capo" loading="lazy"></div>
         <h3>Quick-Change Guitar Capo</h3>
+        <p class="price" data-price="acc-capo"><span>Price</span> <b>Message us for the latest price</b></p>
         <p>One-hand trigger capo for quick key changes on acoustic and electric guitars.</p>
         <div class="ab"><a class="btn gold" href="https://shopee.ph/cliftonguitars123" target="_blank" rel="noopener">Shopee</a><a class="btn tt" href="https://www.tiktok.com/@cliftonguitars" target="_blank" rel="noopener">TikTok</a><a class="btn ghost" href="https://m.me/CliftonGuitars" target="_blank" rel="noopener">Ask</a></div>
       </article>
@@ -1130,7 +1203,6 @@ footer a:hover{color:var(--gold)}
       </ol>
       <div class="cust-opts">
         <div><span class="cl">Bodies</span><span class="chip-c"><i style="background:#c9a54f"></i>Stratocaster</span><span class="chip-c"><i style="background:#c9a54f"></i>Telecaster</span></div>
-        <div><span class="cl">Telecaster pickup options</span><span class="chip-c">Standard Classic Ceramic</span><span class="chip-c">Overwound Ceramic</span><span class="chip-c">Vintage Low Output Alnico</span><span class="chip-c">Red Hot Alnico</span></div>
       </div>
       <div style="margin-top:6px"><a class="btn gold" href="https://www.cliftonguitars.com/" target="_blank" rel="noopener">Design Yours at cliftonguitars.com →</a></div>
     </div>
@@ -1204,8 +1276,7 @@ footer a:hover{color:var(--gold)}
     <div class="vids">
       <a class="vid" href="https://www.youtube.com/watch?v=FFn27eCYAI4" target="_blank" rel="noopener"><span class="pl">▶</span><b>Cheapest ALL SOLID Guitar in the Philippines!</b><small>Clifton S Series · YouTube</small></a>
       <a class="vid" href="https://www.youtube.com/watch?v=B9SdWzgeXqk" target="_blank" rel="noopener"><span class="pl">▶</span><b>Budget All Solid Guitar: Clifton S Series Review</b><small>Build, sound and pickup demo · YouTube</small></a>
-      <a class="vid" href="https://www.youtube.com/watch?v=KfmTKQBcyiY" target="_blank" rel="noopener"><span class="pl">▶</span><b>Clifton Guitar Luna v2 Demo + Review</b><small>Paul Loyola · YouTube</small></a>
-      <a class="vid" href="https://www.youtube.com/watch?v=_pz4xCp2KeE" target="_blank" rel="noopener"><span class="pl">▶</span><b>Clifton Telecustom Review</b><small>Kimwell DCB · YouTube</small></a>
+            <a class="vid" href="https://www.youtube.com/watch?v=_pz4xCp2KeE" target="_blank" rel="noopener"><span class="pl">▶</span><b>Clifton Telecustom Review</b><small>Kimwell DCB · YouTube</small></a>
       <a class="vid" href="https://www.youtube.com/watch?v=I5AYztuGxEA" target="_blank" rel="noopener"><span class="pl">▶</span><b>Vintage Custom Telecaster Full Demo</b><small>Clean &amp; overdrive · YouTube</small></a>
       <a class="vid" href="https://www.youtube.com/watch?v=Kg-SW9Q4ngc" target="_blank" rel="noopener"><span class="pl">▶</span><b>Clifton DWP-1 Unboxing &amp; Full Review</b><small>Promdi Pianist · YouTube</small></a>
       <a class="vid" href="https://www.youtube.com/watch?v=nWEkbhe7XOw" target="_blank" rel="noopener"><span class="pl">▶</span><b>Abby Checks Out the Clifton FWP-01</b><small>Digital piano review · YouTube</small></a>
@@ -1351,7 +1422,7 @@ footer a:hover{color:var(--gold)}
       <div class="row" id="vemail" hidden><span>✉️</span><a class="mail"></a></div>
       <div class="row"><span>💬</span><span>Message us on Facebook to check stock before you visit</span></div>
       <div class="buy">
-        <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Clifton+Guitars+903+Aurora+Blvd+corner+Harvard+Cubao+Quezon+City" target="_blank" rel="noopener">Get Directions</a>
+        <a class="btn gold" href="https://www.google.com/maps/dir/?api=1&destination=Clifton+Guitars+903+Aurora+Blvd+corner+Harvard+St+Cubao+Quezon+City" target="_blank" rel="noopener">Get Directions</a>
         <a class="btn ghost" href="https://m.me/CliftonGuitars" target="_blank" rel="noopener">Message Us</a>
       </div>
     </div>
@@ -1384,7 +1455,8 @@ footer a:hover{color:var(--gold)}
         <li><a href="#phoenix">Phoenix Stratocaster</a></li>
         <li><a href="#pioneer">Pioneer Stratocaster</a></li>
         <li><a href="#telecaster">Vintage Custom Telecaster</a></li>
-        <li><a href="#semi-hollow">Semi Hollow ES335</a></li>
+        <li><a href="#hss-setup">Stratocaster HSS Setup</a></li>
+        <li><a href="#headless">Headless Guitar</a></li>
         <li><a href="#staccato">Staccato AJ335</a></li>
         <li><a href="#jazz-bass">Bass Guitars</a></li>
         <li><a href="#a-series">Acoustic Guitars</a></li>
@@ -1438,13 +1510,14 @@ document.querySelectorAll('.product').forEach(p=>{
     p.querySelectorAll('.thumb').forEach(x=>x.classList.remove('on'));t.classList.add('on');
     main.style.opacity=0;main.parentElement.classList.toggle('dark',t.dataset.dark==='1');
     setTimeout(()=>{main.src=t.querySelector('img').src;main.alt=name+' – '+t.dataset.label;lbl.textContent=t.dataset.label;main.style.opacity=1},150);
+    const pe=p.querySelector('[data-price]');if(pe)setPrice(pe,t.dataset.label);
   }));
 });
 // filters + search
 let cat='all';const q=document.getElementById('q'),nores=document.getElementById('nores');
 function apply(){const term=q.value.trim().toLowerCase();let n=0;
   document.querySelectorAll('.product').forEach(p=>{const ok=(cat==='all'||p.dataset.cat===cat)&&(!term||p.dataset.name.includes(term)||p.dataset.cat.includes(term)||(term==='bass'&&p.dataset.cat==='bass'));p.classList.toggle('hide',!ok);if(ok)n++});
-  document.querySelectorAll('.model').forEach(m=>{const ok=(cat==='all'||cat==='electric')&&(!term||m.dataset.name.includes(term));m.classList.toggle('hide',!ok);if(ok)n++});document.getElementById('more-models').hidden=!document.querySelector('.model:not(.hide)');nores.hidden=n>0;}
+  document.querySelectorAll('.model').forEach(m=>{const ok=(cat==='all'||cat==='electric')&&(!term||m.dataset.name.includes(term));m.classList.toggle('hide',!ok);if(ok)n++});nores.hidden=n>0;}
 document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{
   document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');cat=c.dataset.f;apply();
 }));
@@ -1453,7 +1526,10 @@ document.querySelectorAll('.chip').forEach(c=>{const n=c.dataset.f==='all'?docum
 
 // ---- data from site-data.js ----
 const C=window.CLIFTON||{};
-document.querySelectorAll('[data-price]').forEach(el=>{const v=(C.prices||{})[el.dataset.price];if(v){el.querySelector('b').textContent=v;el.classList.add('has')}});
+function setPrice(el,label){const v=(C.prices||{})[el.dataset.price],b=el.querySelector('b');
+  const s=(v&&typeof v==='object')?(v[label]||v['default']||''):(v||'');
+  if(s){b.textContent=s;el.classList.add('has')}else{b.textContent='Message us for the latest price';el.classList.remove('has')}}
+document.querySelectorAll('[data-price]').forEach(el=>{const t=el.closest('.product')?.querySelector('.thumb.on');setPrice(el,t?t.dataset.label:'')});
 if(C.setupRates){const r=document.getElementById('setupRates');r.textContent=C.setupRates+' · Message us to book.'}
 document.querySelectorAll('[data-pol]').forEach(el=>{const v=(C.policies||{})[el.dataset.pol];if(v)el.textContent=v});
 if(C.phone){const tel='tel:'+C.phone.replace(/[^+0-9]/g,'');const vp=document.getElementById('vphone');vp.hidden=false;const a=vp.querySelector('a');a.href=tel;a.textContent=C.phone;
@@ -1474,6 +1550,11 @@ f.addEventListener('submit',e=>{e.preventDefault();if(!valid())return;const txt=
   window.open('https://m.me/CliftonGuitars?text='+encodeURIComponent(txt),'_blank','noopener')});
 // product "Ask" → preselect in form is handled by Messenger link
 const tt=document.querySelector('.totop');addEventListener('scroll',()=>tt.classList.toggle('show',scrollY>900),{passive:true});
+
+document.querySelectorAll('.more-btn').forEach(b=>b.addEventListener('click',()=>{
+  const p=b.closest('.product'),o=p.classList.toggle('open');
+  b.setAttribute('aria-expanded',o);b.firstChild.textContent=o?'Hide details ':'See details ';
+}));
 </script>
 </body>
 </html>
